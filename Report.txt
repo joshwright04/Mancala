@@ -1,0 +1,7 @@
+After running the test of 100 games several times, the results were inconclusive whether there was an advantage for P1 or not.
+
+However, after increasing the sample size to 10,000 games, and running this several times, P1 has a small advantage of around 2%.
+
+The tie rate is around 6-7%, and the average turns per game hovers around 24-25.
+
+Additionally, I ended up recreating all the tests to use pandas DataFrames for performance / superior data analysis
